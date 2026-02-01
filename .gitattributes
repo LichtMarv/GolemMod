@@ -14,3 +14,4 @@
 *.bbmodel filter=lfs diff=lfs merge=lfs -text
 *.blockymodel filter=lfs diff=lfs merge=lfs -text
 *.lpf filter=lfs diff=lfs merge=lfs -text
+*.js filter=lfs diff=lfs merge=lfs -text
